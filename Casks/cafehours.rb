@@ -1,6 +1,6 @@
 cask "cafehours" do
-  version "0.3.0"
-  sha256 "5da0cd997421d4c3a846f197446942cb228e983167fbb7dc3895b7529c86d837"
+  version "0.3.1"
+  sha256 "d85ac31fe36b359e7fc210f0d2ee71cc49fdc345623499a4b440d8644bc4d320"
 
   url "https://github.com/rogiry/homebrew-CafeHours/releases/download/v#{version}/CafeHours-#{version}.zip"
   name "CafeHours"
